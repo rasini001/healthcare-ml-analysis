@@ -1,0 +1,24 @@
+=== DATA PREPROCESSING REPORT ===
+
+Selected Excel sheet: Raw Data
+
+Before preprocessing:
+- Rows: 47, Columns: 5
+Missing values:
+deaths      0
+pred        0
+pats        0
+smr         0
+crd_rate    0
+
+After preprocessing:
+- Rows: 38, Columns: 5
+Missing values:
+deaths      0
+pred        0
+pats        0
+smr         0
+crd_rate    0
+
+Columns used:
+deaths, pred, pats, smr, crd_rate

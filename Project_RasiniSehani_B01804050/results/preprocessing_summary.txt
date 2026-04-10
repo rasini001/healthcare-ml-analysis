@@ -1,0 +1,39 @@
+=== PREPROCESSING SUMMARY (Board × Month) ===
+
+FULL PANEL (may contain NaNs due to different dataset coverage)
+- Rows: 3094, Cols: 7
+- Month range: 2007-07 to 2025-11
+- Unique boards: 14
+
+MODEL PANEL (trimmed overlap window; ready for modelling)
+- Rows: 952, Cols: 7
+- Month range: 2020-04 to 2025-11
+- Unique boards: 14
+
+First available month per required column (any board):
+- ae_pct_within4: 2007-07
+- beds_occupancy_pct: 2020-04
+- delayed_beddays_scotland: 2016-07
+
+Overlap start month used: 2020-04
+
+Top missing % (FULL PANEL):
+beds_occupancy_pct          69.230769
+delayed_beddays_scotland    48.868778
+hb_code                      0.000000
+ae_attendances               0.000000
+month                        0.000000
+ae_pct_within4               0.000000
+ae_within4                   0.000000
+
+Top missing % (MODEL PANEL):
+hb_code                     0.0
+month                       0.0
+ae_attendances              0.0
+ae_within4                  0.0
+ae_pct_within4              0.0
+beds_occupancy_pct          0.0
+delayed_beddays_scotland    0.0
+
+Columns:
+hb_code, month, ae_attendances, ae_within4, ae_pct_within4, beds_occupancy_pct, delayed_beddays_scotland
